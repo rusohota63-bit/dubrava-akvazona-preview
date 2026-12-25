@@ -1,0 +1,85 @@
+.analytics-consent[hidden] { display: none; }
+.analytics-consent {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 10;
+  inset: auto 16px 16px auto;
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 20px;
+  color: var(--text, #23291c);
+  background: var(--paper, #fbfaf5);
+  border: 1px solid var(--line, #e3decf);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(31, 44, 20, .14);
+}
+.analytics-consent h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+.analytics-consent p { margin: 0 0 14px; font-size: .9rem; line-height: 1.5; }
+.analytics-consent a { color: inherit; text-decoration: underline; }
+.analytics-settings { text-decoration: underline; }
+.analytics-consent-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-consent-actions button {
+  min-height: 44px;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: .875rem;
+  color: inherit;
+  background: var(--cream, #f2eee3);
+  border: 1px solid var(--muted, #5b6350);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.analytics-settings-row { max-width: 1200px; margin: auto; padding: 16px 20px; }
+.analytics-settings {
+  padding: 0;
+  text-align: start;
+  font: inherit;
+  font-size: .875rem;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.footer:has(> .wrap) > .analytics-settings {
+  display: block;
+  width: min(calc(100% - 112px), var(--content, 1320px));
+  margin: 12px auto 0;
+}
+@media (max-width: 1000px) {
+  .footer:has(> .wrap) > .analytics-settings { width: calc(100% - 64px); }
+}
+@media (max-width: 710px) {
+  .footer:has(> .wrap) > .analytics-settings { width: calc(100% - 32px); }
+  .analytics-consent {
+    inset: auto 0 0;
+    width: auto;
+    padding: 8px 12px max(8px, env(safe-area-inset-bottom));
+    border-radius: 8px 8px 0 0;
+  }
+  .analytics-consent h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .analytics-consent p { margin: 0 0 6px; font-size: 13px; line-height: 16px; }
+  .analytics-consent-actions { flex-wrap: nowrap; }
+  .analytics-consent-actions button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 7px 6px;
+    font-size: 13px;
+    line-height: 18px;
+  }
+}
