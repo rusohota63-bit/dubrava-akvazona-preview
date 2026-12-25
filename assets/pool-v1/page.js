@@ -2,7 +2,7 @@ const dialog=document.querySelector("dialog"), large=dialog.querySelector("img")
 let photos=[],pos=0,nameOfPlace="",startX;
 function show(i){
  pos=(i+photos.length)%photos.length;
- large.alt=nameOfPlace+". Фото "+(pos+1);
+ large.alt=(photos[pos].querySelector("img")||{}).alt||nameOfPlace+". Фото "+(pos+1);
  large.src=photos[pos].href;
  caption.textContent=nameOfPlace+" · "+(pos+1)+" / "+photos.length;
 }

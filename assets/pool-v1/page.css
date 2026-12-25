@@ -47,6 +47,8 @@ dialog{padding:0;background:#122014;color:white;max-width:100%;max-height:100%;w
 
 
 
+
+
 /* aq-start */
 /* Страница «Летняя аквазона» */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -98,5 +100,15 @@ details p a{padding-block:8px}
 .end .phones .call{display:flex;width:max-content}
 .nx-footer a{padding-block:8px}.nx-footer nav{gap:0 22px}
 .nx-footer a{padding-block:9px}
+/* SEO-правки */
+.aq-menutxt{margin-top:22px;max-width:620px}
+.aq-menutxt summary{font-size:16px}
+.aq-mt{width:100%;margin:10px 0 6px;font-size:15px}
+.aq-mt th,.aq-mt td{padding:9px 10px;font-size:15px;font-weight:500;color:var(--ink);white-space:normal}
+.aq-mt thead th{font-size:13px;color:#52624e;background:#e7e2d2}
+.aq-mt tbody th{font-weight:600;border-top:1px solid #d5e2dd}.aq-mt td{border-top:1px solid #d5e2dd;font-weight:600;letter-spacing:0;white-space:nowrap}
+.aq-mt td:last-child{text-align:right}
+#questions .aq-year,#questions .fr-year{margin-top:22px;font-size:15px}
+.aq-mt tbody th{font-size:15px}
 
 /* aq-end */
